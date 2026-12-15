@@ -1,14 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="219" viewBox="0 0 400 219" font-family="Consolas, 'Liberation Mono', monospace">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="192" viewBox="0 0 400 192" font-family="Arial, 'Liberation Sans', sans-serif">
 <title>ShelfSense</title>
-<rect x="0" y="0" width="400" height="219" rx="11" fill="#0b0b12"/>
-<text x="19" y="30" fill="#ff4b55" font-size="14" font-weight="700" text-anchor="start">04 /</text>
-<text x="18" y="62" fill="#faf7fa" font-size="22" font-weight="700" text-anchor="start">ShelfSense</text>
-<rect x="275" y="60" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="275" y="51" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="288" y="60" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="288" y="51" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="288" y="42" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="288" y="33" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="301" y="60" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="301" y="51" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="301" y="42" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="314" y="60" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="314" y="51" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="314" y="42" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="314" y="33" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="314" y="24" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="327" y="60" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="327" y="51" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="327" y="42" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="327" y="33" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="327" y="24" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="327" y="15" width="10" height="7" rx="1" fill="#ff4b55"/><rect x="340" y="60" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="340" y="51" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="340" y="42" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="340" y="33" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="353" y="60" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="353" y="51" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="353" y="42" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="366" y="60" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="366" y="51" width="10" height="7" rx="1" fill="#c4aaff"/><rect x="379" y="60" width="10" height="7" rx="1" fill="#c4aaff"/>
-<text x="19" y="94" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">Which batch should a kirana shop sell</text>
-<text x="19" y="115" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">first? ShelfSense uses sales and expiry</text>
-<text x="19" y="136" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">dates to suggest discounts and flag</text>
-<text x="19" y="157" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">what to reorder.</text>
-<path d="M19 177L381 177" stroke="#392631" stroke-width="1"/>
-<text x="19" y="202" fill="#ff8986" font-size="14" font-weight="700" text-anchor="start">React / Supabase / PostgreSQL</text>
-<text x="362" y="202" fill="#c4aaff" font-size="18" font-weight="400" text-anchor="start">↗</text>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf6ff"/><stop offset="1" stop-color="#ede4ff"/></linearGradient></defs><rect width="400" height="192" rx="16" fill="url(#paper)"/>
+<text x="21" y="28" font-size="10.8" fill="#644587" font-weight="700" letter-spacing="1.1">RETAIL FORECASTING</text>
+<text x="20" y="64" font-size="30" fill="#382647" font-weight="700" font-family="Georgia, 'Times New Roman', serif">ShelfSense</text>
+<g transform="translate(265 26)" stroke="#6e4674" stroke-linejoin="round" stroke-width="1.9"><circle cx="56" cy="54" r="51" fill="#e3d6fa" stroke="none"/>
+<path d="M32 57Q51 21 29 13C10 6 8 31 17 44L24 56" fill="#ffd894"/>
+<path d="M15 25L28 22M17 35L29 32M20 45L32 42" stroke="#ba825f"/>
+<path d="M42 60V28L51 17H73L80 28V60Z" fill="#fffcf1"/>
+<path d="M42 28H80M68 28L73 17M68 28V57" fill="none"/>
+<path d="M71 57Q59 39 75 34Q82 33 85 36Q94 32 100 41Q105 51 95 59" fill="#ef93b6"/>
+<path d="M84 35Q85 20 100 22Q97 33 84 35Z" fill="#a8bf93"/>
+<path d="M12 54H102L93 91H21Z" fill="#d993b6"/>
+<rect x="8" y="51" width="98" height="9" rx="3" fill="#ffdde6"/>
+<path d="M32 69L34 82M49 69L50 82M65 69L64 82M82 69L80 82" stroke="#fff3f7" stroke-width="4" stroke-linecap="round"/></g><path transform="translate(361 38) scale(0.84)" fill="#854970" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/><path transform="translate(309 32) scale(0.45)" fill="#644587" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/>
+<text x="21" y="92" font-size="15" fill="#4c3d56" font-weight="400" >Help a kirana shop decide what</text>
+<text x="21" y="112" font-size="15" fill="#4c3d56" font-weight="400" >to discount or reorder using sales</text>
+<text x="21" y="132" font-size="15" fill="#4c3d56" font-weight="400" >history and batch expiry dates.</text>
+<path d="M21 150H378" stroke="#644587" opacity=".24"/>
+<text x="21" y="176" font-size="14" fill="#644587" font-weight="700" >React  ·  Supabase  ·  PostgreSQL</text>
+<path d="M362 177l13 -13m-11 0h11v11" stroke="#644587" stroke-width="2" fill="none" stroke-linecap="round"/>
 </svg>

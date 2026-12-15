@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="124" viewBox="0 0 400 124" font-family="Consolas, 'Liberation Mono', monospace">
-<title>Campus and community</title>
-<rect x="0" y="0" width="400" height="124" rx="12" fill="#090a10"/>
-<path d="M21 21L21 102" stroke="#df3a53" stroke-width="2"/>
-<rect x="16" y="16" width="10" height="10" rx="1" fill="#ff4b55"/>
-<text x="38" y="26" fill="#ff8283" font-size="13" font-weight="700" text-anchor="start">IITM</text>
-<text x="102" y="26" fill="#faf7fa" font-size="14" font-weight="400" text-anchor="start">BS Merit-cum-Means Scholarship</text>
-<rect x="16" y="42" width="10" height="10" rx="1" fill="#ff4b55"/>
-<text x="38" y="52" fill="#ff8283" font-size="13" font-weight="700" text-anchor="start">minor</text>
-<text x="102" y="52" fill="#faf7fa" font-size="14" font-weight="400" text-anchor="start">Multidisciplinary · Generative AI</text>
-<rect x="16" y="68" width="10" height="10" rx="1" fill="#ff4b55"/>
-<text x="38" y="78" fill="#ff8283" font-size="13" font-weight="700" text-anchor="start">DevOps</text>
-<text x="102" y="78" fill="#faf7fa" font-size="14" font-weight="400" text-anchor="start">Microsoft Learn Student Chapter</text>
-<rect x="16" y="94" width="10" height="10" rx="1" fill="#ff4b55"/>
-<text x="38" y="104" fill="#ff8283" font-size="13" font-weight="700" text-anchor="start">build</text>
-<text x="102" y="104" fill="#faf7fa" font-size="14" font-weight="400" text-anchor="start">Hackathons · Datathon Round 2</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="124" viewBox="0 0 400 124" font-family="Arial, 'Liberation Sans', sans-serif">
+<title>Education and campus life</title>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3f5"/><stop offset="1" stop-color="#ede6ff"/></linearGradient></defs><rect width="400" height="124" rx="16" fill="url(#paper)"/>
+<g transform="translate(23 26) scale(0.64)" fill="#cf85b5"><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(0)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(60)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(120)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(180)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(240)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(300)"/><circle r="3.8" fill="#fff2ae"/></g>
+<text x="42" y="31" font-size="14" fill="#644587" font-weight="700" >Minor</text>
+<text x="142" y="31" font-size="14.8" fill="#382647" font-weight="400" >Generative AI · PCCOE</text>
+<g transform="translate(23 62) scale(0.64)" fill="#a38ace"><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(0)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(60)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(120)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(180)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(240)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(300)"/><circle r="3.8" fill="#fff2ae"/></g>
+<text x="42" y="67" font-size="14" fill="#644587" font-weight="700" >Scholarship</text>
+<text x="142" y="67" font-size="14.8" fill="#382647" font-weight="400" >IIT Madras BS · Merit-cum-Means</text>
+<g transform="translate(23 98) scale(0.64)" fill="#e49cba"><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(0)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(60)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(120)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(180)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(240)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(300)"/><circle r="3.8" fill="#fff2ae"/></g>
+<text x="42" y="103" font-size="14" fill="#644587" font-weight="700" >DevOps</text>
+<text x="142" y="103" font-size="14.8" fill="#382647" font-weight="400" >MLSC PCCOE · Executive</text>
 </svg>

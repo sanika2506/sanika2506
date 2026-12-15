@@ -1,26 +1,30 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-  <img src="assets/banner.svg" width="100%" alt="Sanika Shinde — Generative AI | Neural Networks | DSA">
+  <img src="assets/banner.svg" width="100%" alt="Sanika Shinde — Generative AI, neural networks and DSA">
 </picture>
 
-## <img src="assets/node.svg" alt="" width="16"> About me
-
-I’m **Sanika**, a second-year B.Tech student in Information Technology at **PCCOE, Pune**. I’m also pursuing a **BS in Data Science and Applications at IIT Madras**.
-
-I like knowing why a model gives a particular answer. Right now, I’m learning to trace a gradient back to a single weight. I bring the same curiosity to projects like [ShelfSense](https://github.com/sanika2506/ShelfSense), where a shopkeeper can see exactly why the app suggests a discount.
-
 <p align="center">
-  <img src="assets/journey.svg" width="395" alt="IIT Madras BS Merit-cum-Means Scholarship recipient. Generative AI multidisciplinary minor. Microsoft Learn Student Chapter DevOps team. Hackathons and Datathon Round 2.">
-  <a href="https://leetcode.com/u/sanika2506/"><img src="assets/leetcode.svg" width="395" alt="My LeetCode profile and solved problems by difficulty"></a>
+  <a href="https://www.linkedin.com/in/sanika-shinde-472757386/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/sanika2506">GitHub</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/sanika2506/">LeetCode</a>
 </p>
 
-## <img src="assets/node.svg" alt="" width="16"> Selected projects
+I’m **Sanika**, a second-year Information Technology student at **PCCOE, Pune** (B.Tech, 2025–2029). I’m also pursuing a **BS in Data Science and Applications at IIT Madras**.
+
+I like working through the maths behind a model. Right now, I’m building neural networks from scratch and learning how PyTorch computes gradients during backpropagation. I’m also practising [DSA in C++](https://github.com/sanika2506/Leetcode-Dsa) and exploring open source as I prepare for **Google Summer of Code 2027**.
 
 <p align="center">
-  <a href="https://github.com/sanika2506/datathon2"><img src="assets/datathon.svg" width="395" alt="Datathon NLP — PyTorch and Transformers pipeline for classifying pairs of scientific sentences with RoBERTa"></a>
-  <a href="https://github.com/sanika2506/RoadCast"><img src="assets/roadcast.svg" width="395" alt="RoadCast — Python, FastAPI and React dashboard comparing simulated travel times across six Twin Cities routes"></a>
-  <a href="https://github.com/sanika2506/ResQMesh"><img src="assets/mesh.svg" width="395" alt="ResQMesh — Java, JavaFX and REST simulator for routing messages across an offline network"></a>
-  <a href="https://github.com/sanika2506/ShelfSense"><img src="assets/shelf.svg" width="395" alt="ShelfSense — React, Supabase and PostgreSQL app that suggests discounts and reorders for kirana shops"></a>
+  <img src="assets/journey.svg" width="395" alt="Generative AI multidisciplinary minor at PCCOE. IIT Madras BS Merit-cum-Means Scholarship recipient. DevOps Executive at Microsoft Learn Student Chapter, PCCOE.">
+  <a href="https://leetcode.com/u/sanika2506/"><img src="assets/leetcode.svg" width="395" alt="LeetCode problems solved by difficulty"></a>
+</p>
+
+## <img src="assets/node.svg" alt="" width="22"> Selected projects
+
+<p align="center">
+  <a href="https://github.com/sanika2506/datathon2"><img src="assets/datathon.svg" width="395" alt="Datathon — fine-tuning RoBERTa with PyTorch and Transformers to classify relationships between scientific sentences"></a>
+  <a href="https://github.com/sanika2506/RoadCast"><img src="assets/roadcast.svg" width="395" alt="RoadCast — a Python, FastAPI and React dashboard comparing simulated travel times on six Twin Cities routes"></a>
+  <a href="https://github.com/sanika2506/ResQMesh"><img src="assets/mesh.svg" width="395" alt="ResQMesh — a Java, JavaFX and REST simulator for routing messages across an offline mesh network"></a>
+  <a href="https://github.com/sanika2506/ShelfSense"><img src="assets/shelf.svg" width="395" alt="ShelfSense — a React, Supabase and PostgreSQL app suggesting discounts and reorders for kirana shops"></a>
 </p>
 
 <p align="center">
@@ -30,14 +34,13 @@ I like knowing why a model gives a particular answer. Right now, I’m learning 
   <a href="https://github.com/sanika2506/ShelfSense/blob/main/screenshots/overview-desktop.jpg">Dashboard preview</a>
 </p>
 
-## <img src="assets/node.svg" alt="" width="16"> What I’m learning
+## <img src="assets/node.svg" alt="" width="22"> Campus & hackathons
 
-- **Deep learning** · Building neural networks from scratch to understand automatic differentiation and backpropagation.
-- **Generative AI** · Exploring how large language models use retrieved documents in retrieval-augmented generation (RAG).
-- **Data structures and algorithms** · Practising [LeetCode problems in C++](https://github.com/sanika2506/Leetcode-Dsa) and comparing how different solutions use time and memory.
-- **Open source** · Preparing for **Google Summer of Code 2027** by learning how to read unfamiliar codebases and contribute changes.
+- **Microsoft Learn Student Chapter, PCCOE** · As DevOps Executive, I work with other students on the chapter website.
+- **[ElevateX](https://www.linkedin.com/feed/update/urn:li:ugcPost:7504429204663603201/)** · I helped build a prototype that uses OpenCV and a Raspberry Pi to detect whether anyone is waiting for an elevator.
+- **[Hacktoberfest Hack Day Pune](https://www.linkedin.com/feed/update/urn:li:activity:7529911792689537024/)** · My team explored how to use Gemma and retrieval-augmented generation (RAG) to answer questions about legal rights.
 
-## <img src="assets/node.svg" alt="" width="16"> My toolkit
+## <img src="assets/node.svg" alt="" width="22"> My toolkit
 
 <p align="center">
   <img src="assets/stack-languages.svg" width="395" alt="Programming languages — Python, C, C++, Java, JavaScript and R">
@@ -46,9 +49,7 @@ I like knowing why a model gives a particular answer. Right now, I’m learning 
   <img src="assets/stack-tools.svg" width="395" alt="Development tools and storage — Git, GitHub, Docker, VS Code and SQLite">
 </p>
 
-I use SQL with SQLite and PostgreSQL, deploy on Render and also work in Antigravity.
-
-## <img src="assets/node.svg" alt="" width="16"> GitHub activity
+## <img src="assets/node.svg" alt="" width="22"> GitHub activity
 
 <p align="center">
   <a href="https://github.com/sanika2506"><img src="assets/github.svg" width="395" alt="GitHub contributions, weekly activity, current streak and best streak over the past year"></a>
@@ -57,11 +58,9 @@ I use SQL with SQLite and PostgreSQL, deploy on Render and also work in Antigrav
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" width="100%" alt="A lavender snake moves across my GitHub contribution calendar">
+  <img src="assets/snake-light.svg" width="100%" alt="A pink snake moves across my lavender contribution calendar">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/sanika2506">GitHub</a> &nbsp; / &nbsp;
-  <a href="https://leetcode.com/u/sanika2506/">LeetCode</a>
-  <!-- LinkedIn placeholder: add the verified profile URL here. -->
+  <em>Outside of coding, I enjoy trekking, photography, badminton and swimming.</em>
 </p>

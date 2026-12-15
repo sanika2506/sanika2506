@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="219" viewBox="0 0 400 219" font-family="Consolas, 'Liberation Mono', monospace">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="192" viewBox="0 0 400 192" font-family="Arial, 'Liberation Sans', sans-serif">
 <title>RoadCast</title>
-<rect x="0" y="0" width="400" height="219" rx="11" fill="#0b0b12"/>
-<text x="19" y="30" fill="#ff4b55" font-size="14" font-weight="700" text-anchor="start">02 /</text>
-<text x="18" y="62" fill="#faf7fa" font-size="22" font-weight="700" text-anchor="start">RoadCast</text>
-<path d="M270 60H289L310 39H345L364 20H382 M270 30H300L332 62H380" fill="none" stroke="#574558" stroke-width="3"/><path d="M270 60H289L310 39H345L368 62H382" fill="none" stroke="#ff545c" stroke-width="3"/><rect x="266" y="56" width="8" height="8" rx="1" fill="#c4aaff"/><rect x="306" y="35" width="8" height="8" rx="1" fill="#c4aaff"/><rect x="341" y="35" width="8" height="8" rx="1" fill="#c4aaff"/><rect x="378" y="58" width="8" height="8" rx="1" fill="#c4aaff"/>
-<text x="19" y="94" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">When should I leave for work? Compare</text>
-<text x="19" y="115" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">hourly trips and likely delays on six</text>
-<text x="19" y="136" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">Twin Cities routes using simulated</text>
-<text x="19" y="157" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">traffic data.</text>
-<path d="M19 177L381 177" stroke="#392631" stroke-width="1"/>
-<text x="19" y="202" fill="#ff8986" font-size="14" font-weight="700" text-anchor="start">Python / FastAPI / React</text>
-<text x="362" y="202" fill="#c4aaff" font-size="18" font-weight="400" text-anchor="start">↗</text>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6f3"/><stop offset="1" stop-color="#fbe4ef"/></linearGradient></defs><rect width="400" height="192" rx="16" fill="url(#paper)"/>
+<text x="21" y="28" font-size="10.8" fill="#854970" font-weight="700" letter-spacing="1.1">TRAFFIC ANALYSIS</text>
+<text x="20" y="64" font-size="30" fill="#382647" font-weight="700" font-family="Georgia, 'Times New Roman', serif">RoadCast</text>
+<g transform="translate(265 26)"><clipPath id="sky"><circle cx="56" cy="54" r="51"/></clipPath>
+<g clip-path="url(#sky)">
+<rect width="114" height="110" fill="#ffd7dd"/><circle cx="74" cy="28" r="14" fill="#fff5c8"/>
+<path d="M0 53L26 25L53 44L80 35L113 50V106H0Z" fill="#c9b3e3"/>
+<path d="M0 42Q27 52 47 49Q85 39 112 62V112H0" fill="#927bb2"/>
+<path d="M56 48C82 54 27 59 70 70S51 89 42 112" fill="none" stroke="#fff6eb" stroke-width="16"/>
+<path d="M56 48C82 54 27 59 70 70S51 89 42 112" fill="none" stroke="#754d8f" stroke-width="2" stroke-dasharray="5 4"/></g>
+<path d="M72 30C72 48 54 63 54 63S36 48 36 30A18 18 0 1 1 72 30" fill="#c65f98" stroke="#774472" stroke-width="1.7"/><circle cx="54" cy="30" r="7" fill="#fff7f2"/></g><path transform="translate(364 48) scale(0.9)" fill="#644587" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/><path transform="translate(348 38) scale(0.4)" fill="#854970" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/>
+<text x="21" y="92" font-size="15" fill="#4c3d56" font-weight="400" >Compare simulated travel times</text>
+<text x="21" y="112" font-size="15" fill="#4c3d56" font-weight="400" >by hour and see how much extra</text>
+<text x="21" y="132" font-size="15" fill="#4c3d56" font-weight="400" >time to allow for delays.</text>
+<path d="M21 150H378" stroke="#854970" opacity=".24"/>
+<text x="21" y="176" font-size="14" fill="#854970" font-weight="700" >Python  ·  FastAPI  ·  React</text>
+<path d="M362 177l13 -13m-11 0h11v11" stroke="#854970" stroke-width="2" fill="none" stroke-linecap="round"/>
 </svg>

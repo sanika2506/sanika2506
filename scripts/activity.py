@@ -11,9 +11,9 @@ from xml.etree import ElementTree
 
 USER = "sanika2506"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
-RED = "#ff545c"
-WHITE = "#faf7fa"
-MUTED = "#bcb8ca"
+ACCENT = "#efacd9"
+WHITE = "#fff7fd"
+MUTED = "#d5cce8"
 
 
 def query(url, document, token=None):
@@ -39,10 +39,12 @@ def box(x, y, w, h, color):
 
 def card(name, title, content, width=400, height=208):
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}"
- width="{width}" height="{height}" font-family="Consolas, 'Liberation Mono', monospace">
+ width="{width}" height="{height}" font-family="Arial, 'Liberation Sans', sans-serif">
 <title>{escape(title)}</title>
-<rect width="100%" height="100%" fill="#090a10" rx="12"/>
-{box(20, 21, 9, 9, RED)}{label(39, 31, title, 16, WHITE, weight=700)}
+<defs><linearGradient id="dusk" x2="1" y2="1"><stop stop-color="#302442"/><stop offset="1" stop-color="#231d39"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="url(#dusk)" rx="16"/>
+<path fill="{ACCENT}" d="M25 15 Q26 24 34 25 Q26 26 25 35 Q24 26 16 25 Q24 24 25 15Z"/>
+{label(42, 31, title, 17, WHITE, weight=700)}
 {content}
 </svg>
 """
@@ -73,7 +75,7 @@ def contributions(weeks):
     for i, count in enumerate(totals):
         height = round(56 * count / max(1, max(totals)))
         x = round(20 + i * 355 / (len(totals) - 1))
-        parts.append(box(x, 163 - max(height, 2), 5, max(height, 2), RED if count else "#4e303a"))
+        parts.append(box(x, 163 - max(height, 2), 5, max(height, 2), ACCENT if count else "#75638e"))
     parts.append(label(20, 188, "Weekly contributions · past year", 13, MUTED))
     card("github", "GitHub", "".join(parts))
 
@@ -85,7 +87,7 @@ def languages(totals):
     rest = totals.total() - sum(n for _, n in items)
     if rest:
         items.append(("Other", rest))
-    colors = ["#ff484f", "#ff8377", "#ffb49c", "#ecdcff", "#bc96ff", "#756198"]
+    colors = ["#f2a9d8", "#ffd2c2", "#fff0d3", "#e0d6ff", "#baa3ee", "#937abf"]
     parts = [label(380, 31, "public code · bytes", 13, MUTED, "end")]
     cumulative = 0
     for i, (name, n) in enumerate(items):
@@ -148,7 +150,7 @@ def leetcode():
              label(20, 79, counts["All"], 32, WHITE, weight=700),
              label(20, 100, "solved", 14, MUTED)]
     x = 130
-    for i, (level, color) in enumerate(zip(levels, ["#ff535a", "#ffae9c", "#c1a3ff"])):
+    for i, (level, color) in enumerate(zip(levels, [ACCENT, "#ffdbb6", "#ccb3ff"])):
         n = counts[level]
         parts.append(label(130 + i * 90, 99, f"{level} {n}", 13, color))
         length = round(250 * n / counts["All"])
