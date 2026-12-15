@@ -1,20 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="192" viewBox="0 0 400 192" font-family="Arial, 'Liberation Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="182" viewBox="0 0 400 182">
 <title>RoadCast</title>
-<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6f3"/><stop offset="1" stop-color="#fbe4ef"/></linearGradient></defs><rect width="400" height="192" rx="16" fill="url(#paper)"/>
-<text x="21" y="28" font-size="10.8" fill="#854970" font-weight="700" letter-spacing="1.1">TRAFFIC ANALYSIS</text>
-<text x="20" y="64" font-size="30" fill="#382647" font-weight="700" font-family="Georgia, 'Times New Roman', serif">RoadCast</text>
-<g transform="translate(265 26)"><clipPath id="sky"><circle cx="56" cy="54" r="51"/></clipPath>
-<g clip-path="url(#sky)">
-<rect width="114" height="110" fill="#ffd7dd"/><circle cx="74" cy="28" r="14" fill="#fff5c8"/>
-<path d="M0 53L26 25L53 44L80 35L113 50V106H0Z" fill="#c9b3e3"/>
-<path d="M0 42Q27 52 47 49Q85 39 112 62V112H0" fill="#927bb2"/>
-<path d="M56 48C82 54 27 59 70 70S51 89 42 112" fill="none" stroke="#fff6eb" stroke-width="16"/>
-<path d="M56 48C82 54 27 59 70 70S51 89 42 112" fill="none" stroke="#754d8f" stroke-width="2" stroke-dasharray="5 4"/></g>
-<path d="M72 30C72 48 54 63 54 63S36 48 36 30A18 18 0 1 1 72 30" fill="#c65f98" stroke="#774472" stroke-width="1.7"/><circle cx="54" cy="30" r="7" fill="#fff7f2"/></g><path transform="translate(364 48) scale(0.9)" fill="#644587" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/><path transform="translate(348 38) scale(0.4)" fill="#854970" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/>
-<text x="21" y="92" font-size="15" fill="#4c3d56" font-weight="400" >Compare simulated travel times</text>
-<text x="21" y="112" font-size="15" fill="#4c3d56" font-weight="400" >by hour and see how much extra</text>
-<text x="21" y="132" font-size="15" fill="#4c3d56" font-weight="400" >time to allow for delays.</text>
-<path d="M21 150H378" stroke="#854970" opacity=".24"/>
-<text x="21" y="176" font-size="14" fill="#854970" font-weight="700" >Python  ·  FastAPI  ·  React</text>
-<path d="M362 177l13 -13m-11 0h11v11" stroke="#854970" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x=".5" y=".5" width="399" height="181" fill="#101729" stroke="#2c3650" rx="10"/>
+<text x="20" y="28" font-size="11.5" fill="#85c3ff" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" letter-spacing="1">TRAFFIC ANALYSIS</text>
+<text x="19" y="61" font-size="26" fill="#f2f4ff" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="700" letter-spacing="-.5">RoadCast</text>
+<path d="M270 109L303 76H329L359 46H380M276 46H308L340 78V108M304 108L374 38M270 58L327 115H380M280 95H375" fill="none" stroke="#303c57" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M275 98L302 71H331L358 44H377" fill="none" stroke="#85c3ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="275" cy="98" r="5" fill="#b4a4ff"/><circle cx="377" cy="44" r="5" fill="#95d9d7"/><circle cx="331" cy="71" r="3" fill="#f2f4ff"/>
+<text x="20" y="88" font-size="15" fill="#bcc8df" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="400" >Compare simulated travel times</text>
+<text x="20" y="108" font-size="15" fill="#bcc8df" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="400" >by hour and see how much extra</text>
+<text x="20" y="128" font-size="15" fill="#bcc8df" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="400" >time to allow for delays.</text>
+<path d="M20 143H380" fill="none" stroke="#303c57" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="168" font-size="13.5" fill="#f2f4ff" font-family="Consolas, 'Liberation Mono', monospace" font-weight="400" >Python  ·  FastAPI  ·  React</text>
+<path d="M364 169l12 -12m-10 0h10v10" fill="none" stroke="#b4a4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

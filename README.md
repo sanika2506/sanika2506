@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
-  <img src="assets/banner.svg" width="100%" alt="Sanika Shinde — Generative AI, neural networks and DSA">
+  <img src="assets/banner.svg" width="100%" alt="Sanika Shinde — portrait in code and pixels. Generative AI, neural networks and DSA.">
 </picture>
 
 <p align="center">
@@ -58,7 +58,7 @@ I like working through the maths behind a model. Right now, I’m building neura
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" width="100%" alt="A pink snake moves across my lavender contribution calendar">
+  <img src="assets/snake-light.svg" width="100%" alt="A blue snake moves across my lavender contribution calendar">
 </picture>
 
 <p align="center">

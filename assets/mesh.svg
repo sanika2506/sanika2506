@@ -1,18 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="192" viewBox="0 0 400 192" font-family="Arial, 'Liberation Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="182" viewBox="0 0 400 182">
 <title>ResQMesh</title>
-<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6f3"/><stop offset="1" stop-color="#fbe4ef"/></linearGradient></defs><rect width="400" height="192" rx="16" fill="url(#paper)"/>
-<text x="21" y="28" font-size="10.8" fill="#854970" font-weight="700" letter-spacing="1.1">NETWORK SIMULATION</text>
-<text x="20" y="64" font-size="30" fill="#382647" font-weight="700" font-family="Georgia, 'Times New Roman', serif">ResQMesh</text>
-<g transform="translate(265 26)" stroke-linecap="round" stroke-linejoin="round"><circle cx="56" cy="54" r="51" fill="#f8d1df"/>
-<path d="M16 65L40 20L93 37L72 88L16 65L93 37M40 20L72 88" fill="none" stroke="#ab71a4" stroke-width="2" stroke-dasharray="3 6"/>
-<path d="M16 65L40 20L93 37L72 88" fill="none" stroke="#75499d" stroke-width="2.6"/>
-<g fill="#fff5e4" stroke="#75499d" stroke-width="2"><circle cx="16" cy="65" r="6"/><circle cx="40" cy="20" r="6"/><circle cx="93" cy="37" r="6"/><circle cx="72" cy="88" r="6"/></g>
-<g transform="rotate(-21 55 52)" stroke="#64417c" stroke-width="1.9"><rect x="30" y="34" width="51" height="36" rx="5" fill="#fbf7ff"/><path d="M31 68L55 46L80 68" fill="#e4d6fa"/><path d="M31 36L55 56L80 36" fill="#fff5ee"/></g>
-</g><g transform="translate(355 100) scale(0.66)" fill="#b99cdf"><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(0)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(60)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(120)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(180)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(240)"/><ellipse cy="-6.7" rx="4.5" ry="6.8" transform="rotate(300)"/><circle r="3.8" fill="#fff2ae"/></g><path transform="translate(279 50) scale(0.87)" fill="#854970" d="M-10 0Q-1 -1 0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0Z"/>
-<text x="21" y="92" font-size="15" fill="#4c3d56" font-weight="400" >See how a message can reach its</text>
-<text x="21" y="112" font-size="15" fill="#4c3d56" font-weight="400" >destination when a device goes</text>
-<text x="21" y="132" font-size="15" fill="#4c3d56" font-weight="400" >offline in a mesh network.</text>
-<path d="M21 150H378" stroke="#854970" opacity=".24"/>
-<text x="21" y="176" font-size="14" fill="#854970" font-weight="700" >Java  ·  JavaFX  ·  REST</text>
-<path d="M362 177l13 -13m-11 0h11v11" stroke="#854970" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x=".5" y=".5" width="399" height="181" fill="#101729" stroke="#2c3650" rx="10"/>
+<text x="20" y="28" font-size="11.5" fill="#b4a4ff" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" letter-spacing="1">NETWORK SIMULATION</text>
+<text x="19" y="61" font-size="26" fill="#f2f4ff" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="700" letter-spacing="-.5">ResQMesh</text>
+<path d="M277 87L288 48" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M277 87L337 102" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M288 48L323 70" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M288 48L365 41" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M323 70L337 102" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M323 70L376 87" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M337 102L376 87" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M365 41L376 87" fill="none" stroke="#53628c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M277 87L323 70L365 41" fill="none" stroke="#b4a4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="277" cy="87" r="5" fill="#95d9d7"/><circle cx="288" cy="48" r="5" fill="#85c3ff"/><circle cx="323" cy="70" r="5" fill="#b4a4ff"/><circle cx="337" cy="102" r="5" fill="#85c3ff"/><circle cx="365" cy="41" r="5" fill="#95d9d7"/><circle cx="376" cy="87" r="5" fill="#85c3ff"/>
+<text x="20" y="88" font-size="15" fill="#bcc8df" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="400" >See how messages find a new</text>
+<text x="20" y="108" font-size="15" fill="#bcc8df" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="400" >route when a device goes offline</text>
+<text x="20" y="128" font-size="15" fill="#bcc8df" font-family="Arial, 'Liberation Sans', sans-serif" font-weight="400" >in a mesh network.</text>
+<path d="M20 143H380" fill="none" stroke="#303c57" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="168" font-size="13.5" fill="#f2f4ff" font-family="Consolas, 'Liberation Mono', monospace" font-weight="400" >Java  ·  JavaFX  ·  REST</text>
+<path d="M364 169l12 -12m-10 0h10v10" fill="none" stroke="#b4a4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>
