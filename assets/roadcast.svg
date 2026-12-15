@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="219" viewBox="0 0 400 219" font-family="Consolas, 'Liberation Mono', monospace">
+<title>RoadCast</title>
+<rect x="0" y="0" width="400" height="219" rx="11" fill="#0b0b12"/>
+<text x="19" y="30" fill="#ff4b55" font-size="14" font-weight="700" text-anchor="start">02 /</text>
+<text x="18" y="62" fill="#faf7fa" font-size="22" font-weight="700" text-anchor="start">RoadCast</text>
+<path d="M270 60H289L310 39H345L364 20H382 M270 30H300L332 62H380" fill="none" stroke="#574558" stroke-width="3"/><path d="M270 60H289L310 39H345L368 62H382" fill="none" stroke="#ff545c" stroke-width="3"/><rect x="266" y="56" width="8" height="8" rx="1" fill="#c4aaff"/><rect x="306" y="35" width="8" height="8" rx="1" fill="#c4aaff"/><rect x="341" y="35" width="8" height="8" rx="1" fill="#c4aaff"/><rect x="378" y="58" width="8" height="8" rx="1" fill="#c4aaff"/>
+<text x="19" y="94" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">When should I leave for work? Compare</text>
+<text x="19" y="115" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">hourly trips and likely delays on six</text>
+<text x="19" y="136" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">Twin Cities routes using simulated</text>
+<text x="19" y="157" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">traffic data.</text>
+<path d="M19 177L381 177" stroke="#392631" stroke-width="1"/>
+<text x="19" y="202" fill="#ff8986" font-size="14" font-weight="700" text-anchor="start">Python / FastAPI / React</text>
+<text x="362" y="202" fill="#c4aaff" font-size="18" font-weight="400" text-anchor="start">↗</text>
+</svg>

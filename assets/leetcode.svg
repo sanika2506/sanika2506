@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 124"
+ width="400" height="124" font-family="Consolas, 'Liberation Mono', monospace">
+<title>LeetCode</title>
+<rect width="100%" height="100%" fill="#090a10" rx="12"/>
+<rect x="20" y="21" width="9" height="9" rx="1" fill="#ff545c"/><text x="39" y="31" font-size="16" fill="#faf7fa" text-anchor="start" font-weight="700">LeetCode</text>
+<text x="380" y="31" font-size="13" fill="#bcb8ca" text-anchor="end" font-weight="400">15 Dec 2026</text><text x="20" y="79" font-size="32" fill="#faf7fa" text-anchor="start" font-weight="700">199</text><text x="20" y="100" font-size="14" fill="#bcb8ca" text-anchor="start" font-weight="400">solved</text><text x="130" y="99" font-size="13" fill="#ff535a" text-anchor="start" font-weight="400">Easy 133</text><rect x="130" y="58" width="166" height="12" rx="1" fill="#ff535a"/><text x="220" y="99" font-size="13" fill="#ffae9c" text-anchor="start" font-weight="400">Medium 61</text><rect x="297" y="58" width="76" height="12" rx="1" fill="#ffae9c"/><text x="310" y="99" font-size="13" fill="#c1a3ff" text-anchor="start" font-weight="400">Hard 5</text><rect x="374" y="58" width="5" height="12" rx="1" fill="#c1a3ff"/>
+</svg>

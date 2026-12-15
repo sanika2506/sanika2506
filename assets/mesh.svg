@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="219" viewBox="0 0 400 219" font-family="Consolas, 'Liberation Mono', monospace">
+<title>ResQMesh</title>
+<rect x="0" y="0" width="400" height="219" rx="11" fill="#0b0b12"/>
+<text x="19" y="30" fill="#ff4b55" font-size="14" font-weight="700" text-anchor="start">03 /</text>
+<text x="18" y="62" fill="#faf7fa" font-size="22" font-weight="700" text-anchor="start">ResQMesh</text>
+<path d="M276 39L321 59" stroke="#634359" stroke-width="2"/><path d="M276 39L318 19" stroke="#634359" stroke-width="2"/><path d="M318 19L321 59" stroke="#634359" stroke-width="2"/><path d="M318 19L375 30" stroke="#634359" stroke-width="2"/><path d="M321 59L359 65" stroke="#634359" stroke-width="2"/><path d="M359 65L375 30" stroke="#634359" stroke-width="2"/><path d="M276 39L321 59" stroke="#ff4b55" stroke-width="3"/><path d="M321 59L375 30" stroke="#ff4b55" stroke-width="3"/><rect x="272" y="35" width="9" height="9" rx="1" fill="#ff4b55"/><rect x="314" y="15" width="9" height="9" rx="1" fill="#c4aaff"/><rect x="317" y="55" width="9" height="9" rx="1" fill="#ff4b55"/><rect x="355" y="61" width="9" height="9" rx="1" fill="#c4aaff"/><rect x="371" y="26" width="9" height="9" rx="1" fill="#ff4b55"/>
+<text x="19" y="94" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">Can a message get through without a</text>
+<text x="19" y="115" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">cell tower? This simulator finds the</text>
+<text x="19" y="136" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">fewest hops between devices, skipping</text>
+<text x="19" y="157" fill="#c6c4d2" font-size="15" font-weight="400" text-anchor="start">broken links and drained batteries.</text>
+<path d="M19 177L381 177" stroke="#392631" stroke-width="1"/>
+<text x="19" y="202" fill="#ff8986" font-size="14" font-weight="700" text-anchor="start">Java / JavaFX / REST</text>
+<text x="362" y="202" fill="#c4aaff" font-size="18" font-weight="400" text-anchor="start">↗</text>
+</svg>
